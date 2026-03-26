@@ -1,3 +1,4 @@
+// Links: https://github.com/jim3692/Arduino-LiquidCrystal-SoftI2C-library
 #include "lcdDisplay.h"
 
 #include <Arduino.h>
